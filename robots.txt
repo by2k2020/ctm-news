@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://by2k2020.github.io/ctm-news/sitemap.xml
+Sitemap: https://news.ctmrobotics.com/sitemap.xml
